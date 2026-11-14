@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "area": 12,
+    "perimeter": 14,
+    "winding": "counterclockwise"
+  }
+}
